@@ -1,0 +1,14 @@
+# python
+__pycache__/
+*.pyc
+
+# virtual environments
+.venv/
+
+# nanoGPT outputs
+out/
+*.bin
+*.pkl
+
+# OS
+.DS_Store
